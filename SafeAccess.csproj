@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <SignAssembly>True</SignAssembly>
+    <Nullable>enable</Nullable>
+    <AssemblyOriginatorKeyFile>C:\Users\nicholas.j.gibson10\OneDrive - militaryhealth\SNKs\SafeAccess.snk</AssemblyOriginatorKeyFile>
+	  <RootNamespace>SapphTools.SafeAccess</RootNamespace>
+	  <AssemblyName>SapphTools.SafeAccess</AssemblyName>
+	  <SatelliteResourceLanguages>en-US</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="10.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ResultWrapper\ResultWrapper.csproj" />
+  </ItemGroup>
+
+</Project>
