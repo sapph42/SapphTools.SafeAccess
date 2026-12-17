@@ -75,7 +75,7 @@ namespace SapphTools.SafeAccess {
         /// <typeparam name="T">The target type.</typeparam>
         /// <param name="container">The object to convert.</param>
         /// <returns>The converted value, or default on failure.</returns>
-        public static T? SafeGet<T>(object container) {
+    public static T? SafeGet<T>(object? container) {
             return SafeGet<T>(container, null, null, 0);
         }
 
@@ -86,7 +86,7 @@ namespace SapphTools.SafeAccess {
         /// <param name="container">The object containing the property.</param>
         /// <param name="propName">The name of the property.</param>
         /// <returns>The converted value, or default on failure.</returns>
-        public static T? SafeGet<T>(object container, string propName) {
+    public static T? SafeGet<T>(object? container, string propName) {
             return SafeGet<T>(container, propName, null, 0);
         }
 
@@ -98,7 +98,7 @@ namespace SapphTools.SafeAccess {
         /// <param name="propName">The name of the property.</param>
         /// <param name="index">An index or identifier for the property.</param>
         /// <returns>The converted value, or default on failure.</returns>
-        public static T? SafeGet<T>(object container, string propName, object index) {
+    public static T? SafeGet<T>(object? container, string propName, object index) {
             return SafeGet<T>(container, propName, index, 0);
         }
 
